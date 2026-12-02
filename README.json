@@ -176,7 +176,7 @@
                     "open_issues": 106,
                     "owner": "matter-labs",
                     "repo": "zksync",
-                    "stars": 4907,
+                    "stars": 4908,
                     "topics": [
                       "team-core"
                     ]
@@ -232,8 +232,8 @@
                 "id": 669466632,
                 "language": "Circom",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T04:25:39Z",
-                "open_issues": 40,
+                "last_commit": "2026-12-02T14:54:47Z",
+                "open_issues": 39,
                 "owner": "selfxyz",
                 "repo": "self",
                 "stars": 1267,
@@ -257,7 +257,7 @@
                 "open_issues": 76,
                 "owner": "semaphore-protocol",
                 "repo": "semaphore",
-                "stars": 1095,
+                "stars": 1096,
                 "topics": [
                   "circom",
                   "ethereum",
@@ -346,7 +346,7 @@
                 "language": "C",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T10:12:47Z",
-                "open_issues": 152,
+                "open_issues": 153,
                 "owner": "Tongsuo-Project",
                 "repo": "Tongsuo",
                 "stars": 1567,
@@ -458,8 +458,8 @@
                 "id": 47279130,
                 "language": "TeX",
                 "license": "MIT",
-                "last_commit": "2026-11-25T19:21:58Z",
-                "open_issues": 372,
+                "last_commit": "2026-12-01T22:55:21Z",
+                "open_issues": 365,
                 "owner": "zcash",
                 "repo": "zips",
                 "stars": 315,
@@ -563,7 +563,7 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-30T12:16:03Z",
-                "open_issues": 98,
+                "open_issues": 99,
                 "owner": "Consensys-Incorporated",
                 "repo": "gnark",
                 "stars": 1750,
@@ -1021,7 +1021,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:30:42.092Z",
+    "last_updated": "2026-12-02T16:20:50.830Z",
     "original_repository_info": {
       "archived": true,
       "description": "A curated list of awesome things related to learning Zero-Knowledge Proofs (ZKP).",
@@ -1033,7 +1033,7 @@
       "open_issues": 0,
       "owner": "matter-labs-archive",
       "repo": "awesome-zero-knowledge-proofs",
-      "stars": 5844,
+      "stars": 5845,
       "topics": [
         "explaining-snarks",
         "knowledge-proofs",
